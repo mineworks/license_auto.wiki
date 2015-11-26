@@ -1,3 +1,3 @@
 * [https://github.com/rdoc/rdoc rdoc]
-
 * [https://github.com/bbatsov/ruby-style-guide ruby-style-guide]
+* [https://zh.wikipedia.org/wiki/Help:%E7%BC%96%E8%BE%91%E9%A1%B5%E9%9D%A2#.E9.93.BE.E6.8E.A5 MediaWiki format help]
