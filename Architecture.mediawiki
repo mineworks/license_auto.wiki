@@ -1,0 +1,7 @@
+* PostgreSQL
+* Rails, Ruby, Linux CLI, Gemfile
+* Components:
+  cat script/apt-get.deps.sh
+* Puma-server + Nginx
+* Supervisord - manage progresses
+* RabitMQ - deliver message
