@@ -1,0 +1,3 @@
+* [https://github.com/rdoc/rdoc rdoc]
+
+* [https://github.com/bbatsov/ruby-style-guide ruby-style-guide]
